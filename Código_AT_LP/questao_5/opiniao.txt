@@ -1,0 +1,34 @@
+Entre os conceitos que considero mais importantes estão TCP,
+HTTP e HTTPS, além dos endereços IP. Eles fazem parte da
+comunicação entre aplicações e ajudam a entender tanto o
+funcionamento de sistemas quanto a identificação de problemas
+de conexão.
+
+O TCP chamou minha atenção por estar presente na comunicação
+entre cliente e servidor. Durante este trabalho, utilizei esse
+protocolo em uma aplicação que enviava opções do cliente para
+o servidor e recebia as respostas em JSON. Também consegui
+observar, com o Scapy, as etapas SYN, SYN-ACK e ACK do
+estabelecimento da conexão. Isso me ajudou a entender melhor
+o que acontece antes da troca de informações.
+
+Outro assunto importante para mim é a diferença entre HTTP e
+HTTPS. Como estudante de Engenharia de Software, considero
+essencial entender como os dados são transmitidos, principalmente
+em sistemas que trabalham com logins e informações pessoais.
+
+Na atividade, capturei o tráfego das duas conexões e observei que,
+no HTTP, a requisição e a resposta apareciam em texto legível.
+Já no HTTPS, os dados da aplicação eram protegidos pelo TLS.
+
+Os endereços IP também foram importantes na prática. Ao configurar
+o port scanner, consultei o endereço do Ubuntu no WSL e utilizei
+uma sub-rede que o incluía. Isso me ajudou a compreender como o
+endereço identifica uma interface na rede e como ele pode ser
+usado para testar a comunicação com um host.
+
+Na minha vida pessoal, esses conhecimentos podem ajudar a entender
+problemas de acesso à internet e a importância de conexões seguras.
+Na área profissional, acredito que serão úteis para desenvolver
+aplicações que se comuniquem corretamente e para investigar
+erros entre sistemas.
